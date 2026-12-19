@@ -5,15 +5,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.axialdata.net.ico",
     "slug": "axialdata-website",
     "status": "down",
-    "uptime": "97.71%",
-    "uptimeDay": "45.69%",
-    "uptimeWeek": "71.27%",
-    "uptimeMonth": "92.87%",
-    "uptimeYear": "97.47%",
+    "uptime": "97.69%",
+    "uptimeDay": "39.59%",
+    "uptimeWeek": "70.20%",
+    "uptimeMonth": "92.62%",
+    "uptimeYear": "97.45%",
     "time": 764,
     "timeDay": 1057,
     "timeWeek": 701,
-    "timeMonth": 732,
+    "timeMonth": 734,
     "timeYear": 759,
     "dailyMinutesDown": {
       "2026-08-08": 350,
@@ -70,7 +70,7 @@
       "2026-12-16": 357,
       "2026-12-17": 435,
       "2026-12-18": 728,
-      "2026-12-19": 54
+      "2026-12-19": 162
     }
   },
   {
@@ -79,15 +79,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.axialdata.app.ico",
     "slug": "portfolio-pierre-yves-leglise",
     "status": "down",
-    "uptime": "97.67%",
-    "uptimeDay": "46.36%",
-    "uptimeWeek": "71.56%",
-    "uptimeMonth": "92.94%",
-    "uptimeYear": "97.44%",
+    "uptime": "97.66%",
+    "uptimeDay": "39.92%",
+    "uptimeWeek": "70.48%",
+    "uptimeMonth": "92.70%",
+    "uptimeYear": "97.42%",
     "time": 1248,
     "timeDay": 1010,
     "timeWeek": 1028,
-    "timeMonth": 1089,
+    "timeMonth": 1069,
     "timeYear": 1198,
     "dailyMinutesDown": {
       "2026-07-31": 243,
@@ -139,7 +139,7 @@
       "2026-12-16": 352,
       "2026-12-17": 431,
       "2026-12-18": 723,
-      "2026-12-19": 49
+      "2026-12-19": 157
     }
   },
   {
@@ -148,15 +148,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/flexicom.mondialparebrise.app.ico",
     "slug": "flexi-com-frontend",
     "status": "down",
-    "uptime": "98.10%",
-    "uptimeDay": "47.03%",
-    "uptimeWeek": "71.84%",
-    "uptimeMonth": "93.02%",
-    "uptimeYear": "97.90%",
+    "uptime": "98.08%",
+    "uptimeDay": "40.26%",
+    "uptimeWeek": "70.77%",
+    "uptimeMonth": "92.77%",
+    "uptimeYear": "97.88%",
     "time": 570,
     "timeDay": 559,
     "timeWeek": 568,
-    "timeMonth": 541,
+    "timeMonth": 537,
     "timeYear": 560,
     "dailyMinutesDown": {
       "2026-07-29": 382,
@@ -206,7 +206,7 @@
       "2026-12-16": 348,
       "2026-12-17": 426,
       "2026-12-18": 719,
-      "2026-12-19": 44
+      "2026-12-19": 152
     }
   },
   {
@@ -215,15 +215,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/flexicom-api.mondialparebrise.app.ico",
     "slug": "flexi-com-backend",
     "status": "down",
-    "uptime": "98.18%",
-    "uptimeDay": "47.70%",
-    "uptimeWeek": "72.13%",
-    "uptimeMonth": "93.10%",
-    "uptimeYear": "97.99%",
+    "uptime": "98.16%",
+    "uptimeDay": "40.59%",
+    "uptimeWeek": "71.06%",
+    "uptimeMonth": "92.85%",
+    "uptimeYear": "97.97%",
     "time": 539,
     "timeDay": 681,
     "timeWeek": 531,
-    "timeMonth": 538,
+    "timeMonth": 539,
     "timeYear": 539,
     "dailyMinutesDown": {
       "2026-07-29": 372,
@@ -273,7 +273,7 @@
       "2026-12-16": 343,
       "2026-12-17": 421,
       "2026-12-18": 714,
-      "2026-12-19": 39
+      "2026-12-19": 148
     }
   },
   {
@@ -282,15 +282,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/axialquote.axialdata.app.ico",
     "slug": "axial-quote-frontend",
     "status": "down",
-    "uptime": "98.26%",
-    "uptimeDay": "48.36%",
-    "uptimeWeek": "72.42%",
-    "uptimeMonth": "93.17%",
-    "uptimeYear": "98.09%",
+    "uptime": "98.25%",
+    "uptimeDay": "40.92%",
+    "uptimeWeek": "71.34%",
+    "uptimeMonth": "92.93%",
+    "uptimeYear": "98.06%",
     "time": 533,
     "timeDay": 531,
     "timeWeek": 510,
-    "timeMonth": 522,
+    "timeMonth": 520,
     "timeYear": 528,
     "dailyMinutesDown": {
       "2026-07-29": 362,
@@ -340,7 +340,7 @@
       "2026-12-16": 338,
       "2026-12-17": 416,
       "2026-12-18": 709,
-      "2026-12-19": 35
+      "2026-12-19": 143
     }
   },
   {
@@ -353,11 +353,11 @@
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "16.30%",
+    "uptimeYear": "16.28%",
     "time": 487,
     "timeDay": 0,
     "timeWeek": 355,
-    "timeMonth": 366,
+    "timeMonth": 367,
     "timeYear": 427,
     "dailyMinutesDown": {
       "2026-02-02": 103,
@@ -374,7 +374,7 @@
       "2026-02-14": 225,
       "2026-02-15": 208,
       "2026-02-16": 73,
-      "2026-12-19": 173,
+      "2026-12-19": 281,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
@@ -688,15 +688,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/intranet.voilenature.com.ico",
     "slug": "intranet-voile-nature",
     "status": "down",
-    "uptime": "98.44%",
-    "uptimeDay": "49.69%",
-    "uptimeWeek": "72.98%",
-    "uptimeMonth": "93.32%",
-    "uptimeYear": "98.28%",
+    "uptime": "98.42%",
+    "uptimeDay": "42.18%",
+    "uptimeWeek": "71.91%",
+    "uptimeMonth": "93.08%",
+    "uptimeYear": "98.26%",
     "time": 718,
     "timeDay": 790,
     "timeWeek": 804,
-    "timeMonth": 814,
+    "timeMonth": 810,
     "timeYear": 725,
     "dailyMinutesDown": {
       "2026-07-31": 202,
@@ -743,7 +743,7 @@
       "2026-12-16": 328,
       "2026-12-17": 407,
       "2026-12-18": 700,
-      "2026-12-19": 25
+      "2026-12-19": 133
     }
   },
   {
@@ -752,15 +752,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.espritguitare.fr.ico",
     "slug": "esprit-guitare",
     "status": "down",
-    "uptime": "98.54%",
-    "uptimeDay": "50.35%",
-    "uptimeWeek": "73.27%",
-    "uptimeMonth": "93.40%",
-    "uptimeYear": "98.39%",
+    "uptime": "98.52%",
+    "uptimeDay": "42.84%",
+    "uptimeWeek": "72.19%",
+    "uptimeMonth": "93.15%",
+    "uptimeYear": "98.37%",
     "time": 750,
     "timeDay": 1109,
     "timeWeek": 1098,
-    "timeMonth": 1259,
+    "timeMonth": 1265,
     "timeYear": 749,
     "dailyMinutesDown": {
       "2026-07-30": 16,
@@ -809,7 +809,7 @@
       "2026-12-16": 324,
       "2026-12-17": 402,
       "2026-12-18": 695,
-      "2026-12-19": 20
+      "2026-12-19": 128
     }
   },
   {
@@ -818,15 +818,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/barros-music.com.ico",
     "slug": "franck-barros",
     "status": "down",
-    "uptime": "98.63%",
-    "uptimeDay": "51.02%",
-    "uptimeWeek": "73.55%",
-    "uptimeMonth": "93.48%",
-    "uptimeYear": "98.49%",
+    "uptime": "98.61%",
+    "uptimeDay": "43.51%",
+    "uptimeWeek": "72.48%",
+    "uptimeMonth": "93.23%",
+    "uptimeYear": "98.47%",
     "time": 847,
     "timeDay": 959,
     "timeWeek": 824,
-    "timeMonth": 830,
+    "timeMonth": 829,
     "timeYear": 838,
     "dailyMinutesDown": {
       "2026-08-01": 93,
@@ -871,7 +871,7 @@
       "2026-12-16": 319,
       "2026-12-17": 397,
       "2026-12-18": 690,
-      "2026-12-19": 15
+      "2026-12-19": 124
     }
   },
   {
@@ -880,15 +880,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.cdarbitration.com.ico",
     "slug": "claire-debourg-arbitration",
     "status": "down",
-    "uptime": "98.04%",
-    "uptimeDay": "51.68%",
-    "uptimeWeek": "73.84%",
-    "uptimeMonth": "93.55%",
-    "uptimeYear": "97.29%",
+    "uptime": "98.02%",
+    "uptimeDay": "44.18%",
+    "uptimeWeek": "72.77%",
+    "uptimeMonth": "93.31%",
+    "uptimeYear": "97.27%",
     "time": 1463,
     "timeDay": 1533,
     "timeWeek": 1582,
-    "timeMonth": 1707,
+    "timeMonth": 1714,
     "timeYear": 1422,
     "dailyMinutesDown": {
       "2026-06-27": 84,
@@ -969,7 +969,7 @@
       "2026-12-16": 314,
       "2026-12-17": 392,
       "2026-12-18": 685,
-      "2026-12-19": 11
+      "2026-12-19": 119
     }
   },
   {
@@ -978,15 +978,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.vitrailmartinique.com.ico",
     "slug": "vitrail-martinique",
     "status": "down",
-    "uptime": "98.05%",
-    "uptimeDay": "52.35%",
-    "uptimeWeek": "74.13%",
-    "uptimeMonth": "93.63%",
-    "uptimeYear": "97.30%",
+    "uptime": "98.03%",
+    "uptimeDay": "44.84%",
+    "uptimeWeek": "73.05%",
+    "uptimeMonth": "93.39%",
+    "uptimeYear": "97.28%",
     "time": 326,
     "timeDay": 488,
     "timeWeek": 399,
-    "timeMonth": 393,
+    "timeMonth": 391,
     "timeYear": 319,
     "dailyMinutesDown": {
       "2026-06-19": 64,
@@ -1067,7 +1067,7 @@
       "2026-12-16": 309,
       "2026-12-17": 387,
       "2026-12-18": 680,
-      "2026-12-19": 6
+      "2026-12-19": 114
     }
   },
   {
@@ -1076,15 +1076,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.mapausemieuxetre.fr.ico",
     "slug": "ma-pause-mieux-etre",
     "status": "down",
-    "uptime": "98.14%",
-    "uptimeDay": "53.01%",
-    "uptimeWeek": "74.41%",
-    "uptimeMonth": "93.71%",
-    "uptimeYear": "97.43%",
+    "uptime": "98.12%",
+    "uptimeDay": "45.51%",
+    "uptimeWeek": "73.34%",
+    "uptimeMonth": "93.46%",
+    "uptimeYear": "97.41%",
     "time": 856,
     "timeDay": 750,
     "timeWeek": 335,
-    "timeMonth": 652,
+    "timeMonth": 651,
     "timeYear": 816,
     "dailyMinutesDown": {
       "2026-06-12": 226,
@@ -1154,7 +1154,7 @@
       "2026-12-16": 304,
       "2026-12-17": 383,
       "2026-12-18": 675,
-      "2026-12-19": 1
+      "2026-12-19": 109
     }
   }
 ]
